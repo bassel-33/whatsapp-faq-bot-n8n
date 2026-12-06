@@ -6,7 +6,7 @@ A beginner-friendly, rule-based n8n Code node prototype. The same workflow logic
 
 These are illustrative diagrams and mock conversation artwork, not screenshots of a real customer chat.
 
-![WhatsApp FAQ bot workflow overview](workflow-overview.svg)
+![WhatsApp FAQ bot workflow from n8n](workflow-overview.png)
 
 ![Illustrative Arabic WhatsApp conversation](sample-chat.svg)
 
